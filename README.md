@@ -1,4 +1,4 @@
-# Real Estate Business Analytics & Fraud Detection on Divar.ir
+# Real Estate Business Analytics on Divar.ir
 This project analyzes real-world housing listings from Divar.ir to uncover market trends, user behavior patterns, fraudulent listings, and pricing insights across Tehran neighborhoods.
 
 The project combines exploratory data analysis, anomaly detection, and business-oriented analytics to generate actionable product and marketplace insights.
