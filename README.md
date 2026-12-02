@@ -1,67 +1,35 @@
-# Real Estate Business Analytics on Divar.ir
-This project analyzes real-world housing listings from Divar.ir to uncover market trends, user behavior patterns, fraudulent listings, and pricing insights across Tehran neighborhoods.
+# Real Estate Business Analytics on Divar
 
-The project combines exploratory data analysis, anomaly detection, and business-oriented analytics to generate actionable product and marketplace insights.
-# Objectives
-- Detect suspicious/fraudulent listings
-- Analyze seasonal trends in housing demand
-- Study independent vs agency user behavior
-- Evaluate listing quality and completeness
-- Estimate neighborhood-level price per square meter
-# Dataset
-- Source: Divar.ir housing listings on [Hugging Face]([url](https://huggingface.co/datasets/divarofficial/real_estate_ads))
-- Domain: Real estate marketplace analytics
-- Features: property details, pricing, location, timestamps, advertiser type, amenities, etc.
-# Tech Stack
-- Python
-- Pandas
-- NumPy
-- Matplotlib / Seaborn
-- Scikit-learn
-- Jupyter Notebook
-# Key Analyses
-## Fraud Detection
-Identified suspicious listings using price-per-meter outlier analysis and inconsistent rent/deposit combinations.
-## Market Trends
-Analyzed seasonal peaks in rental and sale listings.
-## Listing Quality Analysis
-Measured completeness and informativeness of advertisements.
-## Neighborhood Price Mapping
-Compared average property prices across Tehran districts.
+Exploratory data analysis of real-world housing listings from Divar, Iran's largest classified ads platform, answering five business questions a marketplace product team would ask.
 
-# Results / Insights
-- Residential sell listings were the dominant category among independent users
-- Several pricing outliers indicated potentially fraudulent or low-quality listings
-- Listing activity peaked during specific seasonal periods
-- Significant price-per-meter differences existed between Tehran neighborhoods
+## Dataset
 
-# Repository Structure
-real-estate-business-analytics/
-│
-├── README.md
-├── requirements.txt
-├── real_estate_business_analysis.ipynb
-│
-├── data/
-│   └── sample_dataset.csv
-│
-├── images/
-│   ├── fraud_detection.png
-│   ├── market_trends.png
-│   └── price_analysis.png
-│── src/
-│   ├── data_cleaning.py
-│   ├── preprocessing.py
-│   ├── exploratory_analysis.py
-│   ├── anomaly_detection.py
-│   ├── visualization.py
-│   └── business_insights.py
-└── reports/
-    └── project_report.pdf
+- **Source:** [Divar real estate ads on Hugging Face](https://huggingface.co/datasets/divarofficial/real_estate_ads)
+- **Content:** property details, prices, location, timestamps, advertiser type and amenities (60 columns, most of them sparsely filled)
 
-# Future Improvements
-- Build predictive pricing models
-- Add geospatial visualization dashboards
-- Deploy interactive Streamlit dashboard
-- Apply clustering for neighborhood segmentation
-- Apply Inflation data as an important contributer
+## Business questions
+
+1. **How do private owners use the product, compared with agents?** Private owners mostly post residential sale listings, while most residential rent listings come from agents.
+2. **Which listings should be reviewed for possible fraud?** Flagged listings with extreme price-per-square-metre values and inconsistent rent and deposit combinations.
+3. **When does listing activity peak?** Found the months with the most residential sale and rent listings, which is useful for marketing and capacity planning.
+4. **How informative are apartment listings?** Measured how complete listings are, as a starting point for product ideas that encourage advertisers to add details.
+5. **What does a square metre cost across Tehran neighbourhoods?** Compared average price per square metre by neighbourhood.
+
+## Tech stack
+
+Python · pandas · NumPy · Matplotlib · Seaborn · Jupyter / Google Colab
+
+## Next steps
+
+- Predictive pricing models (see [real-estate-price-prediction](https://github.com/homarad/real-estate-price-prediction))
+- Geospatial dashboards
+- Clustering neighbourhoods into market segments
+- Adjusting prices for inflation
+
+## Repository
+
+```
+real-estate-business-analysis-/
+├── real-estate-business-analytics.ipynb
+└── README.md
+```
